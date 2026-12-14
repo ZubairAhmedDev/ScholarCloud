@@ -1,0 +1,38 @@
+# Python-generated files
+__pycache__/
+*.py[cod]
+build/
+dist/
+wheels/
+*.egg-info/
+
+# Virtual environments and caches
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+credentials.json
+service-account*.json
+*.pem
+*.key
+
+# Local databases and research data
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary backups
+*.backup
+*.bak
+*.before-*
+app_backup.py
+update_research_ui.py
+
+# Operating system files
+.DS_Store
+Thumbs.db
